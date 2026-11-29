@@ -1,0 +1,10 @@
+*
+
+!.gitignore
+!.gitattributes
+!.editorconfig
+
+!go.mod
+!*.go
+
+!*/
